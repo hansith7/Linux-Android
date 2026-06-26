@@ -1,0 +1,10 @@
+{
+  "name": "Linux Distro Builder",
+  "description": "Configure, simulate, and compile custom Linux distributions from your phone. Choose kernels, desktop environments, shell scripts, first-boot driver parameters, and use Gemini to generate custom setup scripts.",
+  "Overwrite": true,
+  "TargetFile": "/metadata.json",
+  "toolAction: 'Updating app metadata'",
+  "toolSummary: 'Metadata configuration'",
+  "toolAction": "Updating app metadata",
+  "toolSummary": "Metadata configuration"
+}
